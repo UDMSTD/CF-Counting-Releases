@@ -1,12 +1,12 @@
 {
   "payload": {
     "schema": 1,
-    "version": "0.4.8",
+    "version": "0.4.9",
     "platform": "windows-x64",
-    "filename": "CFCounting-0.4.8-windows-x64-setup.exe",
-    "url": "https://github.com/UDMSTD/CF-Counting-Releases/releases/download/v0.4.8/CFCounting-0.4.8-windows-x64-setup.exe",
-    "size": 67141275,
-    "sha256": "9796ab61e147a6467344fed63299f981709854d23d31797646efb6195a7955b3"
+    "filename": "CFCounting-0.4.9-windows-x64-setup.exe",
+    "url": "https://github.com/UDMSTD/CF-Counting-Releases/releases/download/v0.4.9/CFCounting-0.4.9-windows-x64-setup.exe",
+    "size": 67142725,
+    "sha256": "11432db22d8196df3d304247d874fa472009f47fdaa7a5672b2e0cc1e6d22228"
   },
-  "signature": "mixTBG/fQTv3bzYpLClDWO6k5Plpma4h6TQNWw5rWBgMnd1oeeIR7UgkSFT2aR3pq3UVaHWkfni9X4zHsvsbAw=="
+  "signature": "/I4ewvNTYdyo43NPkvncsnBCCXRh0FPDUaDg97+uvlkkd0cUKrguHMdGpOiwGlhRVWhTtTPLz1E7bBt24uyeCw=="
 }
